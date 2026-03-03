@@ -1,0 +1,8 @@
+# Limit parallel jobs to reduce memory usage during build
+[build]
+jobs = 1
+
+# Reduce memory/stack pressure during compilation
+[env]
+CARGO_INCREMENTAL = "0"
+

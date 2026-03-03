@@ -1,0 +1,9 @@
+[package]
+name = "aegis-ai"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ort = "1.16" # ONNX Runtime Rust binding
+ndarray = "0.15"
+serde = { version = "1.0", features = ["derive"] }

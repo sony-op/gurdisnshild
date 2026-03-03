@@ -1,0 +1,9 @@
+[package]
+name = "aegis-db"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rusqlite = { version = "0.31", features = ["bundled"] }
+sled = "0.34"
+serde = { version = "1.0", features = ["derive"] }

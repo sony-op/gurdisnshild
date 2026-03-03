@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aegis Web Protection</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: linear-gradient(180deg, #0d1117 0%, #161b22 100%);
+      color: #e6edf3;
+      min-width: 320px;
+      min-height: 400px;
+    }
+    .header {
+      padding: 20px;
+      background: linear-gradient(135deg, #00c9a7 0%, #00a896 100%);
+      border-radius: 0 0 16px 16px;
+      text-align: center;
+    }
+    .header h1 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #0d1117;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .header .badge {
+      font-size: 0.7rem;
+      background: rgba(0,0,0,0.2);
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .content { padding: 20px; }
+    .status-card {
+      background: #21262d;
+      border: 1px solid #30363d;
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 12px;
+    }
+    .status-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+    .status-row:last-child { margin-bottom: 0; }
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #00c9a7;
+      animation: pulse 2s infinite;
+    }
+    .status-dot.warn { background: #f59e0b; }
+    .status-dot.err { background: #ef4444; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.5; }
+    }
+    .stat {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #00c9a7;
+    }
+    .stat-label { font-size: 0.75rem; color: #8b949e; }
+    .footer {
+      padding: 12px 20px;
+      border-top: 1px solid #30363d;
+      font-size: 0.7rem;
+      color: #8b949e;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+      </svg>
+      Aegis Web Protection
+      <span class="badge">AI</span>
+    </h1>
+    <p style="font-size: 0.8rem; color: rgba(0,0,0,0.7); margin-top: 4px;">Privacy-first • Local AI • Real-time</p>
+  </div>
+  <div class="content">
+    <div class="status-card" style="text-align:center;">
+      <label style="display:flex;align-items:center;justify-content:center;gap:10px;">
+        <span style="font-size:1rem;">Protection</span>
+        <input type="checkbox" id="toggleProtection" style="width:32px;height:18px;" />
+      </label>
+      <div style="font-size:0.8rem;color:#8b949e;margin-top:4px;">On/Off</div>
+    </div>
+  </div>
+  <div class="footer">
+    All analysis runs locally. No data leaves your device.
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
